@@ -1,8 +1,12 @@
 If a mod isn't on this list, please test it and add it to the list.
 
+# Broken Mods
+
+* None known yet?
+
 # Partially Working Mods
 
-* ChickenChunks - requires world tick threading to be disabled
+* None known yet?
 
 # Working Mods
 
