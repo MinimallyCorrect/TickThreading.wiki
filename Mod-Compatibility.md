@@ -10,11 +10,11 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Working Mods
 
-(anything in the Mindcrack pack not listed as broken)
+(anything in the MindCrack Mod Pack and the Direwolf20 pack)
 
-* Mystcraft
+* BukkitForge
+* LogisticsPipes (Unofficial SMP Port)
 * Fihgu's Command Mods (install before TT)
-* Equivalent Exchange 3
 * MyTown
 * aPerf - but don't enable ItemGrouping (TT already does that, but faster as it fixes minecraft's built-in grouping), and it's recommended to use TT fast spawning instead of aperf spawn limiting, if you need to change spawning.
 * PermissionsEx (Forge Edition)
