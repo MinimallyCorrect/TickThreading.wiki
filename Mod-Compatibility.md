@@ -12,6 +12,7 @@ If a mod isn't on this list, please test it and add it to the list.
 
 (anything in the MindCrack Mod Pack and the Direwolf20 pack)
 
+* Clay Soldiers Mod
 * BukkitForge
 * LogisticsPipes (Unofficial SMP Port)
 * Fihgu's Command Mods (install before TT)
