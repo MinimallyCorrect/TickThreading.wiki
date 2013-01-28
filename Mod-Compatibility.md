@@ -2,11 +2,11 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Broken Mods
 
-Mcpc-plus http://pastebin.com/2qQqrxJE
+* MCPC+ (http://pastebin.com/2qQqrxJE)
 
 # Partially Working Mods
 
-* None known yet?
+* None known yet.
 
 # Working Mods
 
