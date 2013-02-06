@@ -6,17 +6,16 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Partially Working Mods
 
-* None known yet.
+* BukkitForge - turn off TT's worldCleaning in its config. BukkitForge is doing silly things with already unloaded worlds.
 
 # Working Mods
 
-* aPerf - but don't enable ItemGrouping (TT already does that, but faster as it fixes minecraft's built-in grouping), and it's recommended to use TT fast spawning instead of aperf spawn limiting, if you need to change spawning.
+* aPerf - but don't enable ItemGrouping (TT already does that, but faster as it fixes minecraft's built-in grouping)
 * AdvancedMachines
 * AdvancedSolarPanels
 * AnimalBikes
 * BackMeUp
 * BuildCraft
-* BukkitForge
 * ChargePads
 * ChickenChunks
 * ComputerCraft
