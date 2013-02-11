@@ -38,7 +38,7 @@ If a mod isn't on this list, please test it and add it to the list.
 * MiscPeripherals
 * Mo' Creatures
 * Modular Force Field Systems
-* MystCraft
+* MystCraft (The accelerated symbol will not work)
 * MyTown
 * Nuclear Control
 * ObsidiPlates
