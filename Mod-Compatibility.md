@@ -34,7 +34,6 @@ If a mod isn't on this list, please test it and add it to the list.
 * GregTech
 * IndustrialCraft 2
 * IronChests
-* LogisticsPipes (Unofficial SMP)
 * MiscPeripherals
 * Mo' Creatures
 * Modular Force Field Systems
