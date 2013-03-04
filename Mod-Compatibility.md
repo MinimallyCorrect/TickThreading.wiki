@@ -2,7 +2,8 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Broken Mods
 
-* MCPC+ (http://pastebin.com/2qQqrxJE)
+* MCPC+ if using Tick Threading build below 1050.
+
 
 # Partially Working Mods
 
@@ -34,6 +35,7 @@ If a mod isn't on this list, please test it and add it to the list.
 * GregTech
 * IndustrialCraft 2
 * IronChests
+* MCPC+
 * MiscPeripherals
 * Mo' Creatures
 * Modular Force Field Systems
