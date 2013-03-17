@@ -2,7 +2,7 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Broken Mods
 
-* MCPC+ if using Tick Threading build below 1050.
+* MCPC+ - however it may now be working in latest builds. You are advised to disable worldUnloading in TT's config.
 
 
 # Partially Working Mods
