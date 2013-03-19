@@ -7,7 +7,7 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Partially Working Mods
 
-* MCPC+ - will not work at all in any builds before #1050. You are advised to disable worldUnloading in TT's config. Stuff will probably break, needs more testing.
+* MCPC+ - will not work at all in any builds before #1050. Stuff will probably break, needs more testing.
 * BukkitForge - turn off TT's worldCleaning in its config. BukkitForge is doing silly things with already unloaded worlds.
 
 # Working Mods
