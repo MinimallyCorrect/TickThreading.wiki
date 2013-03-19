@@ -2,7 +2,7 @@ If a mod isn't on this list, please test it and add it to the list.
 
 # Broken Mods
 
-* XyCraft - multiblocks are having... issues.
+* Tropicraft
 
 
 # Partially Working Mods
@@ -59,6 +59,7 @@ If a mod isn't on this list, please test it and add it to the list.
 * TrainCraft
 * Twilight Forest
 * Wireless Redstone - Chicken Bones Edition
+* XyCraft
 
 #Mods that will Never Work
 
