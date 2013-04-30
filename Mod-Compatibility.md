@@ -10,6 +10,7 @@ If a mod isn't on this list, please test it and add it to the list.
 * BukkitForge - turn off TT's worldCleaning or worldUnloading in its config. BukkitForge is doing silly things with already unloaded worlds.
 * GriefPrevention - requires worldUnloading or worldCleaning to be disabled.
 * Towny - requires worldUnloading or worldCleaning to be disabled.
+* Applied Energistics - issues with occasional item loss, see http://ae-mod.info/Frequently-Asked-Questions/
 
 # Working Mods
 
