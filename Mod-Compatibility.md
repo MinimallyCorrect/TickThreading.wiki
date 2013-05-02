@@ -3,7 +3,7 @@ If a mod isn't on this list, please test it and add it to the list.
 # Broken Mods
 
 * Tropicraft
-* Applied Energistics - issues with frequent item loss on some setups, see https://github.com/nallar/TickThreading/issues/246
+* Applied Energistics - issues with frequent item loss on some setups, see [#246](https://github.com/nallar/TickThreading/issues/246)
 
 # Partially Working Mods
 
@@ -64,4 +64,4 @@ If a mod isn't on this list, please test it and add it to the list.
 
 #Mods that will Never Work
 
-* Better than Wolves
+* Anything incompatible with Forge, for example Better than Wolves
