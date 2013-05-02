@@ -3,7 +3,7 @@ If a mod isn't on this list, please test it and add it to the list.
 # Broken Mods
 
 * Tropicraft
-* Applied Energistics - issues with frequent item loss on some setups, see #264
+* Applied Energistics - issues with frequent item loss on some setups, see #246
 
 # Partially Working Mods
 
