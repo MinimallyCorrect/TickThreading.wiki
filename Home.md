@@ -7,6 +7,7 @@ Welcome to the TickThreading wiki!
 * dump with permission node me.nallar.tickthreading.minecraft.commands.DumpCommand
 
 ### Command Usage
+All Command usage can be found [here](https://github.com/nallar/TickThreading/wiki/Commands).
 
 ## Mod Compatibility
 You can find the mod compatiablity list located [HERE](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility)
