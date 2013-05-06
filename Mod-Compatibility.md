@@ -4,6 +4,7 @@ If a mod isn't on this list, please test it and add it to the list.
 
 * Tropicraft
 * Applied Energistics - issues with frequent item loss on some setups, see [#246](https://github.com/nallar/TickThreading/issues/246)
+* Portal Gun (Faith Plates glitch)
 
 # Partially Working Mods
 
