@@ -10,5 +10,5 @@ Welcome to the TickThreading wiki!
 All Command usage can be found [here](https://github.com/nallar/TickThreading/wiki/Commands).
 
 ## Mod Compatibility
-You can find the mod compatiablity list located [HERE](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility)
+You can find the mod compatibility list located [HERE](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility)
 
