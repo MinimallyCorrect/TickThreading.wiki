@@ -3,7 +3,7 @@ If a mod isn't on this list, please test it and add it to the list.
 # Broken Mods
 
 * Tropicraft
-* Applied Energistics - issues with frequent item loss on some setups, see [#246](https://github.com/nallar/TickThreading/issues/246)
+
 # Partially Working Mods
 
 * BukkitForge - turn off TT's worldCleaning or worldUnloading in its config. BukkitForge is doing silly things with already unloaded worlds.
