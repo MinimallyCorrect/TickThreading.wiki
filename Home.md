@@ -1,10 +1,10 @@
 Welcome to the TickThreading wiki!
 
 ##  Permissions
-* ticks with permission node me.nallar.tickthreading.minecraft.commands.TicksCommand
-* tps with permission node me.nallar.tickthreading.minecraft.commands.TPSCommand
-* profile with permission node me.nallar.tickthreading.minecraft.commands.ProfileCommand
-* dump with permission node me.nallar.tickthreading.minecraft.commands.DumpCommand
+* ticks with permission node nallar.tickthreading.minecraft.commands.TicksCommand
+* tps with permission node nallar.tickthreading.minecraft.commands.TPSCommand
+* profile with permission node nallar.tickthreading.minecraft.commands.ProfileCommand
+* dump with permission node nallar.tickthreading.minecraft.commands.DumpCommand
 
 ### Command Usage
 All Command usage can be found [here](https://github.com/nallar/TickThreading/wiki/Commands).
