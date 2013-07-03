@@ -13,7 +13,7 @@ All Command usage can be found [here](https://github.com/nallar/TickThreading/wi
 You can find the mod compatibility list located [HERE](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility)
 
 ## SSH Auto update/patch script
-make a update.sh with the code found [HERE](https://github.com/nallar/TickThreading/wiki/SSH-Update-Script)
+Make a update.sh with the code found [HERE](https://github.com/nallar/TickThreading/wiki/SSH-Update-Script)
 put update.sh in the minecraft server root folder ( where the ftbserver.jar is (for ftb server))
 log in to ssh and to the commands:
 stop server
