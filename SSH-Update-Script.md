@@ -7,4 +7,4 @@ fi
  
 rm mods/TickThreading-*.jar
 wget http://nallar.me/buildservice/job/TickThreading/$1/artifact/target/TickThreading.jar -O mods/TickThreading-$1.jar
-java -cp "mods/TickThreading-$1.jar:lib/guava-12.0.1.jar" me.nallar.tickthreading.patcher.PatchMain patcher "ftbserver.jar,coremods,mods" "$@" `
+java -cp "mods/TickThreading-$1.jar:lib/guava-12.0.1.jar" me.nallar.tickthreading.patcher.PatchMain patcher "ftbserver.jar,coremods,mods" "$@"`
