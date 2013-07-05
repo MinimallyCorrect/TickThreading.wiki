@@ -28,5 +28,5 @@ Edit your Minecraft startup to be like [THIS](https://github.com/nallar/TickThre
 - [Right click remote host and add jmx connection](https://imageshack.us/a/img594/4728/1sw.png)
 - [Add server ip and port 3333 and click OK](https://imageshack.us/a/img607/8408/zpeb.png)
 - [2x click the jmx connection,go to sampler,and click CPU to start sampling.](https://imageshack.us/a/img547/2684/yb3i.png)
-- [Let the sampling run for 30-1 hour,stop it,den click snapshot button](https://imageshack.us/a/img259/2294/jkih.png)
+- [Let the sampling run for 30-1 hour,stop it,then click snapshot button](https://imageshack.us/a/img259/2294/jkih.png)
 - [Save the result and upload to a host site or attache it directly to your issue](https://imageshack.us/a/img560/2757/odhv.png)
