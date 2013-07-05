@@ -30,9 +30,9 @@ Edit your Minecraft startup to be like [THIS](https://github.com/nallar/TickThre
 ![](https://imageshack.us/a/img594/4728/1sw.png)
 - Add server ip and port 3333 and click OK
 ![](https://imageshack.us/a/img607/8408/zpeb.png)
-- 2x click the jmx connection,go to sampler,and click CPU to start sampling.
+- Double click the jmx connection, go to sampler and click CPU to start sampling.
 ![](https://imageshack.us/a/img547/2684/yb3i.png)
 - Let the sampler run for 20-40 minutes, stop it, then click the snapshot button
 ![](https://imageshack.us/a/img259/2294/jkih.png)
-- Save the result and upload to a host site or attache it directly to your issue
+- Save the result and upload to a host site or attach it directly to your issue
 ![](https://imageshack.us/a/img560/2757/odhv.png)
