@@ -1,0 +1,1 @@
+java -Xmx3072M -Dcom.sun.management.jmxremote.port=3333 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -jar ftbserver.jar
