@@ -34,5 +34,5 @@ Edit your Minecraft startup to be like [THIS](https://github.com/nallar/TickThre
 ![](https://imageshack.us/a/img547/2684/yb3i.png)
 - Let the sampler run for 20-40 minutes, stop it, then click the snapshot button
 ![](https://imageshack.us/a/img259/2294/jkih.png)
-- Save the result and upload to a host site or attach it directly to your issue
+- Save the result and upload to a host site (recommend dropbox public folder)
 ![](https://imageshack.us/a/img560/2757/odhv.png)
