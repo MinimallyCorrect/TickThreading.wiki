@@ -1,17 +1,14 @@
 Welcome to the TickThreading wiki!
 
 ##  Commands
-### Permissions
+### [Usage](https://github.com/nallar/TickThreading/wiki/Commands)
+### Permission Nodes
 * ticks with permission node nallar.tickthreading.minecraft.commands.TicksCommand
 * tps with permission node nallar.tickthreading.minecraft.commands.TPSCommand
 * profile with permission node nallar.tickthreading.minecraft.commands.ProfileCommand
 * dump with permission node nallar.tickthreading.minecraft.commands.DumpCommand
 
-### Usage
-All Command usage can be found [here](https://github.com/nallar/TickThreading/wiki/Commands).
-
-## Mod Compatibility
-See the mod compatibility list [here](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility).
+## [Mod Compatibility](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility)
 
 ## Automatic update script
 - Create the file "update.sh" in your server folder containing [this script](https://github.com/nallar/TickThreading/wiki/SSH-Update-Script)
