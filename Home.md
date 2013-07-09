@@ -1,28 +1,28 @@
 Welcome to the TickThreading wiki!
 
-##  Permissions
+##  Commands
+### Permissions
 * ticks with permission node nallar.tickthreading.minecraft.commands.TicksCommand
 * tps with permission node nallar.tickthreading.minecraft.commands.TPSCommand
 * profile with permission node nallar.tickthreading.minecraft.commands.ProfileCommand
 * dump with permission node nallar.tickthreading.minecraft.commands.DumpCommand
 
-### Command Usage
+### Usage
 All Command usage can be found [here](https://github.com/nallar/TickThreading/wiki/Commands).
 
 ## Mod Compatibility
-You can find the mod compatibility list located [HERE](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility)
+See the mod compatibility list [here](https://github.com/nallar/TickThreading/wiki/Mod-Compatibility).
 
-## SSH Auto update/patch script
-Make a update.sh with the code found [HERE](https://github.com/nallar/TickThreading/wiki/SSH-Update-Script) ,
-put update.sh in the minecraft server root folder ( where the ftbserver.jar is (for ftb server))
-log in to ssh and do the commands:
-stop server
-- `cd /patch/to/server` mine is ( cd /home/haos/service192/ )
+## Automatic update script
+- Create the file "update.sh" in your server folder containing [this script](https://github.com/nallar/TickThreading/wiki/SSH-Update-Script)
+- Change "ftbserver.jar" in the script to your server jar name
+- Stop the server
+- `cd /path/to/server` for example, cd /home/minecraft/StarswirlsServer/
 - `sh update.sh lastSuccessfulBuild`
-wait for script to finish then start server :)
+- Start the server
 
 ## VisualVM snapshot Remote connection
-Edit your Minecraft startup to be like [THIS](https://github.com/nallar/TickThreading/wiki/start) then 
+- Edit your Minecraft startup to be like [this](https://github.com/nallar/TickThreading/wiki/start) then 
 [Download](http://java.net/projects/visualvm/downloads/download/release135/visualvm_135.zip) and run VisualVM (the exe is in VisualVM/bin)
 - Add your server ip to remote host
 ![](https://imageshack.us/a/img94/2908/m1s5.jpg)
