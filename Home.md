@@ -33,3 +33,4 @@ Welcome to the TickThreading wiki!
 ![](https://imageshack.us/a/img259/2294/jkih.png)
 - Save the result and upload to a host site (recommend dropbox public folder)
 ![](https://imageshack.us/a/img560/2757/odhv.png)
+- Go back to your normal server start script
