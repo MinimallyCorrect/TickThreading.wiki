@@ -27,7 +27,7 @@ Welcome to the TickThreading wiki!
 ![](https://imageshack.us/a/img594/4728/1sw.png)
 - Add server ip and port 3333 and click OK
 ![](https://imageshack.us/a/img607/8408/zpeb.png)
-- Double click the jmx connection, go to sampler and click CPU to start sampling.
+- Double click the jmx connection, go to sampler. Click settings, and set sampling frequency to 20ms. Then click CPU to start sampling.
 ![](https://imageshack.us/a/img547/2684/yb3i.png)
 - Let the sampler run for 20-40 minutes, stop it, then click the snapshot button
 ![](https://imageshack.us/a/img259/2294/jkih.png)
