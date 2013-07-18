@@ -19,8 +19,8 @@ Welcome to the TickThreading wiki!
 - Start the server
 
 ## VisualVM snapshot Remote connection
-- Edit your Minecraft startup to be like [this](https://github.com/nallar/TickThreading/wiki/start) then 
-[Download](http://java.net/projects/visualvm/downloads/download/release135/visualvm_135.zip) and run VisualVM (the exe is in VisualVM/bin)
+- Edit your server's java parameters to be like [this](https://github.com/nallar/TickThreading/wiki/start) then 
+[download](http://java.net/projects/visualvm/downloads/download/release135/visualvm_135.zip) and run VisualVM (the exe is in VisualVM/bin)
 - Remember to revert to your old start.sh after - leaving it like this is a security risk!
 - Add your server ip to remote host
 ![](https://imageshack.us/a/img94/2908/m1s5.jpg)
