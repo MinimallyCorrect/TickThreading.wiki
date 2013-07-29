@@ -3,6 +3,7 @@ If a mod isn't on this list, please test it and add it to the list.
 # Broken Mods
 
 * Tropicraft
+* Part of Factorization: Barrels will not work.  If placed they will make you crash, and if placed before installation of TickThreading, all of them will be deleted and anything stored in them will be gone.
 
 # Partially Working Mods
 
