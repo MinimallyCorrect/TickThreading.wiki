@@ -1,17 +1,30 @@
 If a mod isn't on this list, please test it and add it to the list.
 
-# Broken Mods
+#1.6.4
+
+## Broken mods
+
+## Partially working mods
+
+## Working mods
+
+#1.5.2
+No stable TT builds for this MC version will be released. Expect very poor compatibility.
+
+#1.4.7
+
+## Broken Mods
 
 * Tropicraft
 * Part of Factorization: Barrels will not work.  If placed they will make you crash, and if placed before installation of TickThreading, all of them will be deleted and anything stored in them will be gone.
 
-# Partially Working Mods
+## Partially Working Mods
 
 * BukkitForge - turn off TT's worldCleaning or worldUnloading in its config. BukkitForge is doing silly things with already unloaded worlds.
 * GriefPrevention - requires worldUnloading or worldCleaning to be disabled.
 * Towny - requires worldUnloading or worldCleaning to be disabled.
 
-# Working Mods
+## Working Mods
 
 * aPerf - but don't enable ItemGrouping (TT already does that, but faster as it fixes minecraft's built-in grouping)
 * AdvancedMachines
