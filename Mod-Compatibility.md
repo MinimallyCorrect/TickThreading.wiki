@@ -5,6 +5,7 @@ If a mod isn't on this list, please test it and add it to the list.
 ## Broken mods
 
 ## Partially working mods
+Roguelike Dungeons - chunkPopulationRange must be set to 5 in ttlaunch.properties
 
 ## Working mods
 
