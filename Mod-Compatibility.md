@@ -3,7 +3,8 @@ If a mod isn't on this list, please test it and add it to the list.
 #1.6.4
 
 ## Broken mods
-
+Thermal Expansion
+ 
 ## Partially working mods
 Roguelike Dungeons - chunkPopulationRange must be set to 5 in ttlaunch.properties
 
