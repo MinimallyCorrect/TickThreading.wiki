@@ -1,7 +1,12 @@
 If a mod isn't on this list, please test it and add it to the list.
 
-#1.6.4
-No stable TT builds for this MC version will be released. Expect very poor compatibility.
+#1.8.9
+
+## Broken Mods
+
+## Partially Working Mods
+
+## Working Mods
 
 #1.5.2
 No stable TT builds for this MC version will be released. Expect very poor compatibility.
